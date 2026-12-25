@@ -1,0 +1,9 @@
+{
+  "_comment": "Limites de autorização. Ações nesta lista SEMPRE exigem aprovação humana no COMMAND CENTER.",
+  "requireApproval": ["stop", "restart", "spend", "send_external", "deploy", "delete", "publish", "payment"],
+  "autoApprove": ["pause", "resume", "set_priority", "ping", "diagnose"],
+  "agentInactiveAfterSec": 90,
+  "staleTaskAfterMin": 30,
+  "retentionDays": 90,
+  "maxAutoRetries": 8
+}

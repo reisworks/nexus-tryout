@@ -1,0 +1,17 @@
+{
+  "_comment": "Registro de agentes. Edite livremente: id, nome, região do cérebro, função e conexões esperadas. Nenhum agente aparece como ativo até enviar heartbeat real.",
+  "agents": [
+    { "id": "CORE",       "role": "Inteligência central: coordena todos os agentes, prioriza filas e toma decisões de roteamento.", "region": "prefrontal",   "links": ["SCOUT","OUTREACH","SALES","STRATEGIST","ARCHITECT","DEVELOPER","VISION","REVIEWER","REFINER","DELIVERY","GUARDIAN"] },
+    { "id": "SCOUT",      "role": "Prospecção: encontra e pontua potenciais clientes (negócios sem site ou com site fraco).",             "region": "occipital",    "links": ["OUTREACH","CORE"] },
+    { "id": "OUTREACH",   "role": "Primeiro contato com o cliente por canais oficiais.",                                                   "region": "broca",        "links": ["SALES","SCOUT"] },
+    { "id": "SALES",      "role": "Atendimento, qualificação, negociação e conversão.",                                                    "region": "temporal_l",   "links": ["STRATEGIST","OUTREACH","CORE"] },
+    { "id": "STRATEGIST", "role": "Entende as necessidades do cliente e gera o briefing.",                                                 "region": "frontal_r",    "links": ["ARCHITECT","SALES"] },
+    { "id": "ARCHITECT",  "role": "Planeja estrutura, páginas, conteúdo e stack de cada site.",                                            "region": "parietal_l",   "links": ["DEVELOPER","VISION","STRATEGIST"] },
+    { "id": "DEVELOPER",  "role": "Desenvolve o site/landing page.",                                                                       "region": "motor",        "links": ["REVIEWER","VISION","ARCHITECT"] },
+    { "id": "VISION",     "role": "Gera, trata e otimiza imagens.",                                                                        "region": "visual",       "links": ["DEVELOPER","REVIEWER"] },
+    { "id": "REVIEWER",   "role": "Revisão técnica, visual e funcional (QA).",                                                             "region": "parietal_r",   "links": ["REFINER","DELIVERY","DEVELOPER"] },
+    { "id": "REFINER",    "role": "Implementa alterações pedidas pelo cliente ou pelo REVIEWER.",                                          "region": "temporal_r",   "links": ["REVIEWER","DELIVERY"] },
+    { "id": "DELIVERY",   "role": "Apresenta, publica e entrega o projeto; registra o financeiro.",                                       "region": "cerebellum",   "links": ["SALES","CORE"] },
+    { "id": "GUARDIAN",   "role": "Monitoramento, diagnóstico e recuperação de falhas. O watchdog do servidor NEURAL CORE opera como GUARDIAN.", "region": "brainstem", "links": ["CORE"] }
+  ]
+}

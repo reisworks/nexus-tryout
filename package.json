@@ -1,0 +1,14 @@
+{
+  "name": "neural-core",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NEURAL CORE — AI Command Center do Projeto Fábrica de Dinheiro",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "setup": "npm --prefix client install && npm --prefix client run build",
+    "start": "npm --prefix server start",
+    "dev": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "test": "npm --prefix server test"
+  }
+}

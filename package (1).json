@@ -1,0 +1,12 @@
+{
+  "name": "neural-core-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "NEURAL CORE backend: universal event bus, SSE, SQLite, CONNECT, maintenance. Zero dependencies (Node >= 22.13).",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --env-file-if-exists=../.env --no-warnings=ExperimentalWarning index.js",
+    "test": "node --no-warnings=ExperimentalWarning --test test/*.test.js"
+  }
+}
